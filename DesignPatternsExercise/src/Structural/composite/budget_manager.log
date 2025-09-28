@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-09-27T16:18:08.900344600Z</date>
+  <millis>1758989888900</millis>
+  <nanos>344600</nanos>
+  <sequence>4</sequence>
+  <logger>CompositeMain</logger>
+  <level>INFO</level>
+  <class>CompositeMain</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>App exited.</message>
+</record>
+</log>

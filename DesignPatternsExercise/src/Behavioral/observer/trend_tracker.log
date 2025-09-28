@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-09-27T16:23:00.595837400Z</date>
+  <millis>1758990180595</millis>
+  <nanos>837400</nanos>
+  <sequence>2</sequence>
+  <logger>ObserverMain</logger>
+  <level>INFO</level>
+  <class>ObserverMain</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>App exited.</message>
+</record>
+</log>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-09-27T16:16:39.663446600Z</date>
+  <millis>1758989799663</millis>
+  <nanos>446600</nanos>
+  <sequence>2</sequence>
+  <logger>BuilderMain</logger>
+  <level>INFO</level>
+  <class>BuilderMain</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>App exited.</message>
+</record>
+</log>
